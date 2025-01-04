@@ -1,0 +1,1 @@
+[Wiki address](https://wo-s-kitchen.fandom.com/wiki/)
